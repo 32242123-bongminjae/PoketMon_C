@@ -1,0 +1,35 @@
+﻿  MainCode.c
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(48,17): warning C4305: '초기화 중': 'double'에서 'float'(으)로 잘립니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(212,25): warning C4013: 'time'이(가) 정의되지 않았습니다. extern은 int형을 반환하는 것으로 간주합니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(492,33): warning C4047: '함수': 'char'의 간접 참조 수준이 'char [10]'과(와) 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(492,33): warning C4024: 'Damage': 형식 및 실제 매개 변수 1의 형식이 서로 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(492,55): warning C4047: '함수': 'char'의 간접 참조 수준이 'char [10]'과(와) 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(492,55): warning C4024: 'Damage': 형식 및 실제 매개 변수 2의 형식이 서로 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(495,33): warning C4047: '함수': 'char'의 간접 참조 수준이 'char [10]'과(와) 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(495,33): warning C4024: 'Damage': 형식 및 실제 매개 변수 1의 형식이 서로 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(495,55): warning C4047: '함수': 'char'의 간접 참조 수준이 'char [10]'과(와) 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(495,55): warning C4024: 'Damage': 형식 및 실제 매개 변수 2의 형식이 서로 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(652,37): warning C4047: '함수': 'char'의 간접 참조 수준이 'char [10]'과(와) 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(652,37): warning C4024: 'Damage': 형식 및 실제 매개 변수 1의 형식이 서로 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(652,62): warning C4047: '함수': 'char'의 간접 참조 수준이 'char [10]'과(와) 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(652,62): warning C4024: 'Damage': 형식 및 실제 매개 변수 2의 형식이 서로 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(663,37): warning C4047: '함수': 'char'의 간접 참조 수준이 'char [10]'과(와) 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(663,37): warning C4024: 'Damage': 형식 및 실제 매개 변수 1의 형식이 서로 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(663,63): warning C4047: '함수': 'char'의 간접 참조 수준이 'char [10]'과(와) 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(663,63): warning C4024: 'Damage': 형식 및 실제 매개 변수 2의 형식이 서로 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(674,37): warning C4047: '함수': 'char'의 간접 참조 수준이 'char [10]'과(와) 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(674,37): warning C4024: 'Damage': 형식 및 실제 매개 변수 1의 형식이 서로 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(674,63): warning C4047: '함수': 'char'의 간접 참조 수준이 'char [10]'과(와) 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(674,63): warning C4024: 'Damage': 형식 및 실제 매개 변수 2의 형식이 서로 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(685,37): warning C4047: '함수': 'char'의 간접 참조 수준이 'char [10]'과(와) 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(685,37): warning C4024: 'Damage': 형식 및 실제 매개 변수 1의 형식이 서로 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(685,63): warning C4047: '함수': 'char'의 간접 참조 수준이 'char [10]'과(와) 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(685,63): warning C4024: 'Damage': 형식 및 실제 매개 변수 2의 형식이 서로 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(692,18): warning C4028: 정식 매개 변수 1이(가) 선언과 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(692,32): warning C4028: 정식 매개 변수 2이(가) 선언과 다릅니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(696,33): warning C4244: '초기화 중': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(712,33): warning C4244: '초기화 중': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(1417,20): warning C4552: '+': 식의 결과가 사용되지 않습니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(1632,5): warning C4098: 'StartGame': 'void' 함수에서 값을 반환하고 있습니다.
+C:\Users\bongm\source\repos\SW_Project1\SW_Project1\MainCode.c(872,1): warning C4715: 'Typechange': 모든 제어 경로에서 값을 반환하지는 않습니다.
+  SW_Project1.vcxproj -> C:\Users\bongm\source\repos\SW_Project1\x64\Debug\SW_Project1.exe
